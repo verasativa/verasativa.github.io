@@ -134,7 +134,8 @@ figure{margin:0 0 20px;position:relative}
 .investigo{background:var(--paper)}
 .investigo .pic{aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
 
-.educo .pic{margin:0}
+.educo .pic{margin:0;border:3px solid var(--ink)}
+.educo figcaption{margin-top:12px;font-size:15px;line-height:1.5}
 blockquote{margin:28px 0 0;padding:0;font-size:clamp(20px,1.9vw,26px);line-height:1.4;font-weight:700;text-wrap:balance}
 blockquote footer{font-weight:400;font-size:17px;margin-top:10px}
 
