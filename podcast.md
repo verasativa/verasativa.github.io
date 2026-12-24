@@ -13,14 +13,6 @@ Episodios cada 2 semanas.
 
 ## Suscribete en tu plataforma favorita
 
-<div class="custom-links">
-<a class="icon-apple" href="https://podcasts.apple.com/cl/podcast/stem-queer/id1525092316" title="Apple Podcasts">
-  <i class="fa fa-apple fa-5x"></i>
-</a>
-<a class="icon-spotify" href="https://open.spotify.com/show/5U9HsxMPbxg8EZwxMlGtJN">
-  <i class="fa fa-spotify fa-5x"></i>
-</a>
-<a class="icon-youtube" href="https://www.youtube.com/c/STEMqueer">
-  <i class="fa fa-youtube fa-5x"></i>
-</a>
-</div>
+- [Apple Podcasts](https://podcasts.apple.com/cl/podcast/stem-queer/id1525092316)
+- [Spotify](https://open.spotify.com/show/5U9HsxMPbxg8EZwxMlGtJN)
+- [YouTube](https://www.youtube.com/c/STEMqueer)

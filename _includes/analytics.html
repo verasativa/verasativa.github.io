@@ -1,0 +1,6 @@
+{% comment %}
+  Umami: cookieless analytics, off until umami_website_id is set in _config.yml.
+  data-domains keeps local builds out of the numbers. /diagnostico/ uses the
+  bare layout, which never includes this file: that page promises no tracking.
+{% endcomment %}
+{% if site.umami_website_id %}<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umami_website_id }}" data-domains="verasativa.com"></script>{% endif %}

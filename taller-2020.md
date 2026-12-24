@@ -1,5 +1,5 @@
 ---
-layout: workshop
+layout: page
 title: Escuela chilota de ciencias de datos
 image: "/assets/img/IMG_7689.JPG"
 description: Aprende o profundiza ciencia de datos, trabajando con los datos y problemas que te interesan a ti.

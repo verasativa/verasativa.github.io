@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<section class="band"><div class="in about">
+  <div class="work">
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {{ content }}
+  </div>
+  <img src="{{ '/assets/img/home/vera.jpg' | relative_url }}" width="960" height="960" alt="Vera sentada en un museo, frente a un cuadro que dice: “ojo” con los Desarrolladores">
+</div></section>
+{% if page.quote %}
+<section class="band said"><div class="in">
+  <blockquote><span lang="{{ page.quote.lang | default: 'es' }}">“{{ page.quote.text }}”</span><footer>{{ page.quote.author }}</footer></blockquote>
+</div></section>
+{% endif %}

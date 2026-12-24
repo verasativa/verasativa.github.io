@@ -1,95 +1,122 @@
 ---
 layout: default
+description: Visión computacional, protección de datos personales, electrónica, mapas y clases. El portafolio de Vera Sativa.
+image: /assets/img/home/card.jpg
 ---
+<section class="band hero"><div class="in ad">
+  <div class="shot"><div>
+    <img src="/assets/img/home/quien.jpg" width="1280" height="540" alt="Una persona de negro, con la cara pixelada, sentada en un museo frente a un cuadro que dice: “ojo” con Desarrolladores">
+    <button class="face" id="quien" type="button"><b>¿Quién es?</b></button>
+  </div></div>
+  <div class="copy">
+    <h1>Lideré el primer equipo de visión computacional de una telco chilena. Su mejor decisión fue un <span class="boxed">reconocimiento facial</span> <span class="unbuilt">que no construimos.</span></h1>
+    <p id="nadie" aria-live="polite"></p>
+  </div>
+</div></section>
 
-<div class="teaserimage">
-    <div class="teaserimage-image" {% if site.cover %}style="background-image: url({{ site.cover | prepend: site.baseurl }})"{% endif %}>
-        Teaser Image
+<section class="band veo"><div class="in">
+  <div class="verb"><h2>Veo</h2><p>visión computacional</p></div>
+  {% comment %} Local only: this piece and its footage are not in the repository. {% endcomment %}
+  {% assign footage = site.static_files | where: "path", "/assets/video/veo-1.mp4" | first %}
+  {% if footage %}{% include veo-local.html %}{% endif %}
+  <article class="wide">
+    <figure>
+      <video src="/assets/video/ojo-al-choro.mp4?v=2" poster="/assets/img/home/ojo-al-choro.jpg" width="900" height="500" muted loop playsinline preload="none" aria-label="Una línea de cultivo de choritos vista desde un dron, con cada flotador marcado y su peso estimado"></video>
+      <span class="tag">cifras de demostración</span>
+      <button class="pause" type="button" hidden>Pausar</button>
+    </figure>
+    <div class="work">
+      <h3>ojo al choro</h3>
+      <p>Cuántos kilos de choritos cuelgan de una línea, estimados desde un dron. La cámara mide lo que asoma y el resto es Arquímedes.</p>
+      <ol class="steps">
+        <li><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M22 58C22 24 98 24 98 58Z" fill="#00e5b0"/><path d="M14 30V18H26M94 18H106V30M106 56V68H94M26 68H14V56" fill="none" stroke="#fff" stroke-width="3"/></svg><b>Área</b>lo que asoma</li>
+        <li><svg viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="46" rx="42" ry="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M18.600 41A42 30 0 1 0 101.400 41Z" fill="#00e5b0"/><path d="M2 41H118" stroke="#fff" stroke-width="3"/></svg><b>Volumen</b>lo que se hunde</li>
+        <li><svg viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="20" rx="26" ry="15" fill="none" stroke="#fff" stroke-width="3"/><path d="M2 18H118" stroke="#fff" stroke-width="3"/><path d="M48 34V84M60 36V88M72 34V84" stroke="#00e5b0" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 10"/></svg><b>Kilos</b>lo que cuelga</li>
+      </ol>
+      <p class="note">44 flotadores en un vuelo real en Pullao, Chiloé. Los kilos son cifras de demostración, falta calibrarlos con una cosecha pesada.</p>
     </div>
+  </article>
+</div></section>
+
+<section class="band cuido"><div class="in">
+  <div class="verb"><h2>Cuido</h2><p>protección y gobernanza de datos personales</p></div>
+  <div class="two">
+    <article class="work">
+      <div class="scene"><div class="doors" role="group" aria-label="¿Quién más ve los sueldos de tu empresa?">
+        <button class="door ajar" type="button" aria-pressed="false" data-name="contador" data-say="El contador ve la planilla completa, y es el que más se olvida."><i></i><b>Contador</b></button>
+        <button class="door" type="button" aria-pressed="false" data-name="soporte TI" data-say="Soporte entra al computador donde está la planilla."><i></i><b>Soporte TI</b></button>
+        <button class="door" type="button" aria-pressed="false" data-name="banco" data-say="El banco sabe cuánto y cuándo le pagas a cada persona."><i></i><b>Banco</b></button>
+        <button class="door" type="button" aria-pressed="false" data-name="sindicato" data-say="El sindicato recibe la lista de quienes cotizan en él."><i></i><b>Sindicato</b></button>
+      </div></div>
+      <p class="say" id="puertas" aria-live="polite">¿Quién más ve los sueldos de tu empresa? Abre una puerta.</p>
+      <h3>Diagnóstico Ley 21.719</h3>
+      <p>Cada persona o empresa que ve esos datos es una puerta, y la ley te pide saber cuántas tienes. Son 20 preguntas en unos 10 minutos, corren en tu navegador y no me llega nada hasta que tú decidas mandármelo. La ley parte el 15 de octubre de 2027.</p>
+      <a class="btn" href="/diagnostico/">Hacer el diagnóstico</a>
+    </article>
+    <article class="work">
+      <div class="scene"><div class="chest">
+        <p>Pago de sueldos (ejemplo inventado)</p>
+        <dl class="drawers">
+          <div class="drawer"><dt>Qué datos</dt><dd>RUT, hijos, estado civil</dd></div>
+          <div class="drawer"><dt>De quién</dt><dd>trabajadores, menores de edad</dd></div>
+          <div class="drawer"><dt>Para qué</dt><dd>pagar el sueldo según contrato y beneficios sindicales</dd></div>
+          <div class="drawer"><dt>Dónde están</dt><dd>AWS Cloud Rollpay</dd></div>
+          <div class="drawer"><dt>Hasta cuándo</dt><dd>5 años después del término de contrato</dd></div>
+          <div class="drawer empty" id="cajon"><dt>Quién los ve</dt><dd>vacío</dd></div>
+        </dl>
+      </div></div>
+      <p class="say" id="falta">Falta llenar un cajón. Las puertas saben la respuesta.</p>
+      <h3><img src="/assets/img/home/okio.png" width="40" height="40" alt="">Okio</h3>
+      <p>Un software que muestra qué cajón falta llenar en el registro de datos personales de una organización. La ley chilena llama RAT a ese registro.</p>
+      <div class="zip" hidden>
+        <svg viewBox="0 0 600 130" aria-hidden="true"></svg>
+        <input type="range" min="0" max="100" value="58" aria-label="Cerrar el cierre entre SDM y DPV">
+      </div>
+      <p>Por dentro es un cierre eclair. Un lado es el SDM, el método alemán para proteger datos personales, y el otro es el DPV, un vocabulario común para nombrarlos.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band reparo"><div class="in">
+  <div class="verb"><h2>Reparo</h2><p>con mis vecinos</p></div>
+  <p class="lead">Llegamos con algo roto en la mano, y bien perdidos en la postdemocracia.</p>
+  <article class="wide">
+    <label class="switch"><input type="checkbox" role="switch" id="prende" checked aria-label="Prender el motor"><span class="on" aria-hidden="true">I</span><span class="off" aria-hidden="true">O</span></label>
+    <div>
+      <p class="motor"><span class="yes">El motor prende,</span><span class="no">o no prende.</span></p>
+      <p class="lead">El objeto nos educa, sin anestesia pero sin maldad. No nos deconstruye para dejarnos en piezas, sino para dejarnos parados en algo exóticamente firme, junto a mis vecinos.</p>
+      <p class="work">En la Minga de Reparación arreglamos electrónica y autos. Lo cuento más largo en mi ensayo de Los Retazos Nº 1, el fanzine de la Minga.</p>
+    </div>
+  </article>
 </div>
+{% include street.html %}
+</section>
 
-<header class="blog-header">
-    {% if site.logo %}
-      <a class="blog-logo" href="{{site.url}}{{site.baseurl}}" style="background-image: url('{{ site.logo | prepend: site.baseurl }}')">{{ site.title }}</a>
-    {% endif %}
-    <h1 class="blog-title">{{ site.title }}</h1>
-    <h2 class="blog-description">{{ site.description }}</h2>
-    <div class="custom-links">
-      {% for social in site.social %}
-        {% if social.url %}
-            <a class="icon-{{ social.icon }}" href="{{ social.url }}" {% if social.desc %} title="{{ social.desc }}"{% endif %}">
-              <i class="fa fa-{{ social.icon }}"></i>
-            </a>
-            &nbsp;&nbsp;·&nbsp;&nbsp;
-        {% endif %}
-      {% endfor %}
-          <a href="/about" class="btn">Acerca de / About me</a>
-    </div>
-</header>
+<section class="band investigo"><div class="in">
+  <div class="verb"><h2>Investigo</h2><p>mapas y datos públicos</p></div>
+  <div class="two">
+    <article class="work">
+      <img class="pic" loading="lazy" src="/assets/img/home/mapocho.jpg" width="1200" height="1091" alt="Mapa del Mapocho, con el camino del derrame en rojo desde Los Bronces hasta Santiago">
+      <h3><a href="https://escuelitachilota.cl/2026/12/23/mapocho-de-la-mina-al-mar.html">El Mapocho, de la mina al mar</a></h3>
+      <p>Seguí el agua desde la mina Los Bronces hasta el mar y le puse encima lo que se midió en ella después de los derrames. En los últimos 93 kilómetros no hay ni una medición con lugar cierto.</p>
+    </article>
+    <article class="work">
+      <img class="pic" loading="lazy" src="/assets/img/home/huillin.jpg" width="1080" height="810" alt="Un huillín asomado en el río, mirando a la cámara">
+      <h3><a href="https://escuelitachilota.cl/2026/11/16/agua-de-chiloe.html">De la cuenca a la llave: el agua de Chiloé</a></h3>
+      <p>Partí dibujando las cuencas, que son los corredores biológicos de la isla, y terminé dibujando lo frágil que es el agua que llega a nuestras casas.</p>
+      <p class="note">Un huillín en el río Negro. Foto: <a href="https://www.instagram.com/carlawillin/">Carla Willin</a></p>
+    </article>
+  </div>
+</div></section>
 
-
-<main class="content" role="main">
-
-    {% if site.tags.featured %}
-    <h5 class="index-headline featured"><span>Featured</span></h5>
-
-    <div class="container featured">
-      {% for post in site.tags.featured %}
-        <article class="post" itemscope itemtype="http://schema.org/BlogPosting" role="article">
-          <div class="article-item">
-            <header class="post-header">
-              <h2 class="post-title" itemprop="name"><a href="{{ post.url | prepend: site.baseurl }}" itemprop="url">{{ post.title }}</a></h2>
-            </header>
-            <section class="post-excerpt" itemprop="description">
-              <p>{{ post.content | strip_html | truncatewords: 50 }}</p>
-            </section>
-            <div class="post-meta">
-              <time datetime="{{ post.date | date_to_long_string }}">{{ post.date | date_to_long_string }}</time>
-  <!--            <span class="post-tags-set">on {{#foreach tags}}<span class="post-tag-{{slug}}">{{#if @first}}{{else}}, {{/if}}<a href="/tag/{{slug}}">{{name}}</a></span>{{/foreach}}</span>-->
-            </div>
-          </div>
-        </article>
-      {% endfor %}
-    </div>
-
-    <h5 class="index-headline normal"><span>Regular</span></h5>
-    {% endif %}
-
-    <div class="cf frame">
-      {% for post in paginator.posts %}
-        <article class="post" itemscope itemtype="http://schema.org/BlogPosting" role="article">
-          <div class="article-item">
-            <header class="post-header">
-              <h2 class="post-title" itemprop="name"><a href="{{ post.url | prepend: site.baseurl }}" itemprop="url">{{ post.title }}</a></h2>
-            </header>
-            <section class="post-excerpt" itemprop="description">
-              <p>{{ post.excerpt | strip_html | truncatewords: 50 }}</p>
-            </section>
-            <div class="post-meta">
-              <time datetime="{{ post.date | date_to_long_string }}">{{ post.date | date_to_long_string }}</time>
-<!--            <span class="post-tags-set">on {{#foreach tags}}<span class="post-tag-{{slug}}">{{#if @first}}{{else}}, {{/if}}<a href="/tag/{{slug}}">{{name}}</a></span>{{/foreach}}</span>-->
-            </div>
-          </div>
-        </article>
-      {% endfor %}
-    </div>
-
-    <nav class="pagination" role="navigation">
-      {% if paginator.next_page %}
-        <a class="newer-posts" href={{ "/page" | prepend: site.baseurl | append: paginator.next_page }}>&larr; Older posts</a>
-      {% endif %}
-      <span class="page-number">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
-      {% if paginator.previous_page %}
-        {% if paginator.page == 2 %}
-          <a class="older-posts" href={{ "/" | prepend: site.baseurl }}>Newer posts &rarr;</a>
-        {% else %}
-          <a class="older-posts" href={{ "/page" | prepend: site.baseurl | append: paginator.previous_page }}>Newer posts &rarr;</a>
-        {% endif %}
-      {% endif %}
-    </nav>
-
-
-    <!-- {{!! After all the posts, we have the previous/next pagination links }}
-    {{pagination}} -->
-
-</main>
+<section class="band educo"><div class="in">
+  <div class="verb"><h2>Educo</h2><p>clases y talleres</p></div>
+  <div class="wide">
+    <img class="pic" loading="lazy" src="/assets/img/home/relieve.jpg" width="792" height="594" alt="Un relieve en miniatura, rosado, sobre una baranda frente al agua">
+    <article class="work">
+      <h3><a href="https://escuelitachilota.cl/escuelita/">Escuelita Chilota</a></h3>
+      <p>Educando un estudiante a la vez, cada uno a su nivel. Aquí se aprende haciendo un proyecto propio, y el contenido va apareciendo cuando el proyecto lo pide.</p>
+      <blockquote>“Es realmente una especialista muy muy muy avanzada, pero tiene la empatía para ir enseñando a personas que estamos recién adentrándonos en este proceso de los datos.”<footer>Maricel González, Gerencia de Desarrollo de IDIEM, Universidad de Chile</footer></blockquote>
+    </article>
+  </div>
+</div></section>

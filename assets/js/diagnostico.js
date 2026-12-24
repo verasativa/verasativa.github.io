@@ -10,7 +10,8 @@
   'use strict';
 
   var VERSION = '1.0';
-  var CORREO = 'hola@verasativa.com';
+  // Joined here so address harvesters do not find it whole in the source.
+  var CORREO = ['hola', 'verasativa.com'].join('@');
   var FUENTE = 'https://github.com/verasativa/verasativa.github.io/blob/master/assets/js/diagnostico.js';
 
   /* ---------------------------------------------------------------- data -- */

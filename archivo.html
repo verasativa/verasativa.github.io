@@ -1,0 +1,23 @@
+---
+layout: default
+title: Archivo
+description: Textos, un libro y un podcast de años anteriores.
+permalink: /archivo/
+---
+<div class="band"><div class="in prose archive">
+  <h1>Archivo</h1>
+  <p>Textos y proyectos de años anteriores. Lo nuevo sale en la <a href="https://escuelitachilota.cl/">Escuelita Chilota</a>.</p>
+  <h2>Textos</h2>
+  <ul>
+  {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{% include date_es.html date=post.date %}</time></li>
+  {% endfor %}
+  </ul>
+  <h2>Otros</h2>
+  <ul>
+    <li><a href="/data-science-cheat-book/">Data science cheat book</a><span>libro de apuntes</span></li>
+    <li><a href="/STEM.queer/">STEM.queer()</a><span>podcast</span></li>
+    <li><a href="https://escuelitachilota.cl/2021/04/09/filtracion-facebook.html">¿Cómo se refleja Chile a través de las redes sociales?</a><span>con Ignacia Taré, en la Escuelita</span></li>
+  </ul>
+  <p class="act">♡ Copiar es un acto de amor. Copia y comparte estos textos.</p>
+</div></div>

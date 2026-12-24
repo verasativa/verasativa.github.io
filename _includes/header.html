@@ -1,6 +1,9 @@
-<!-- header start -->
-
-{% if site.float_logo %}
-  <a href="{{ site.url }}{{ site.baseurl }}" class="logo-readium"><span class="logo" style="background-image: url({{ site.logo }})"></span></a>
-{% endif %}
-<!-- header end -->
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="in">
+  <a class="me" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/home/v.png' | relative_url }}" alt="" width="60" height="60">{{ site.title }}</a>
+  <nav aria-label="Principal">
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>Sobre mí</a>
+    <a href="{{ '/archivo/' | relative_url }}"{% if page.url == '/archivo/' %} aria-current="page"{% endif %}>Archivo</a>
+    <a href="#contacto">Escríbeme</a>
+  </nav>
+</div></header>

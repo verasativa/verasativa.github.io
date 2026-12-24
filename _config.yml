@@ -1,7 +1,6 @@
 # Build settings
 plugins:
   - jemoji
-  - jekyll-paginate
   - jekyll-redirect-from
 # Site settings
 title: Vera Sativa
@@ -19,9 +18,10 @@ cover: "/assets/images/chilewic.jpg"
 # name: 'Dirk Fabisch'
 author: 'Vera Sativa'
 author_image: "/assets/images/avatar.jpeg"
-og_default_img: "/assets/images/avatar.jpeg"
-timezone: Americas/Santiago
-paginate:	10
+og_default_img: "/assets/img/home/card.jpg"
+# Create the site in Umami and paste its id here to turn analytics on.
+umami_website_id:
+timezone: America/Santiago
 
 url: "https://verasativa.com" # the base hostname & protocol for your site
 baseurl: ""
