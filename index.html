@@ -16,9 +16,20 @@ image: /assets/img/home/card.jpg
 
 <section class="band veo"><div class="in">
   <div class="verb"><h2>Veo</h2><p>visión computacional</p></div>
-  {% comment %} Local only: this piece and its footage are not in the repository. {% endcomment %}
-  {% assign footage = site.static_files | where: "path", "/assets/video/veo-1.mp4" | first %}
-  {% if footage %}{% include veo-local.html %}{% endif %}
+  <article class="sg">
+    <figure>
+      <div class="cams">
+        <video src="/assets/video/veo-1.mp4?v=2" poster="/assets/img/home/veo-1.jpg" width="952" height="640" muted loop playsinline preload="none" aria-label="Cámara nocturna que sigue la patente de un bus que se acerca, tapada en parte"></video>
+        <video src="/assets/video/veo-2.mp4?v=2" poster="/assets/img/home/veo-2.jpg" width="940" height="640" muted loop playsinline preload="none" aria-label="Otra cámara muestra el bus de lado, con la pértiga, el banderín y la baliza detectados"></video>
+      </div>
+      <button class="pause" type="button" hidden>Pausar</button>
+    </figure>
+    <div class="cap">
+      <h3>Sierra Gorda</h3>
+      <div class="work"><p>Seguridad dentro de una mina. Una cámara lee la patente y la otra revisa que el bus traiga su pértiga, su banderín y su baliza. En otra mina fueron más de 100 cámaras a la vez.</p>
+      <p>La base es <a href="https://github.com/verasativa/cvutils">cvutils</a>, código abierto que partió en Odd Industries.</p></div>
+    </div>
+  </article>
   <article class="wide">
     <figure>
       <video src="/assets/video/ojo-al-choro.mp4?v=2" poster="/assets/img/home/ojo-al-choro.jpg" width="900" height="500" muted loop playsinline preload="none" aria-label="Una línea de cultivo de choritos vista desde un dron, con cada flotador marcado y su peso estimado"></video>
